@@ -1,0 +1,4 @@
+/llama.cpp/
+/local-*/
+__pycache__/
+*.gguf*

@@ -1,0 +1,244 @@
+{
+  "GPU1": {
+    "on": [
+      {
+        "id": "pelican",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 311,
+          "prompt_ms": 474.77,
+          "prompt_per_token_ms": 1.5265916398713826,
+          "prompt_per_second": 655.0540261600354,
+          "predicted_n": 512,
+          "predicted_ms": 7399.992,
+          "predicted_per_token_ms": 14.481393346379647,
+          "predicted_per_second": 69.05412870716617,
+          "draft_n": 2382,
+          "draft_n_accepted": 349
+        }
+      },
+      {
+        "id": "hexagon",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 335,
+          "prompt_ms": 335.459,
+          "prompt_per_token_ms": 1.0013701492537312,
+          "prompt_per_second": 998.6317254865721,
+          "predicted_n": 512,
+          "predicted_ms": 5964.712,
+          "predicted_per_token_ms": 11.672626223091978,
+          "predicted_per_second": 85.67052357263854,
+          "draft_n": 1817,
+          "draft_n_accepted": 388
+        }
+      },
+      {
+        "id": "solar",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 330,
+          "prompt_ms": 264.079,
+          "prompt_per_token_ms": 0.8002393939393939,
+          "prompt_per_second": 1249.6260588687476,
+          "predicted_n": 512,
+          "predicted_ms": 5917.604,
+          "predicted_per_token_ms": 11.580438356164384,
+          "predicted_per_second": 86.35251699843381,
+          "draft_n": 1909,
+          "draft_n_accepted": 382
+        }
+      }
+    ],
+    "off": [
+      {
+        "id": "pelican",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 311,
+          "prompt_ms": 275.173,
+          "prompt_per_token_ms": 0.8848006430868167,
+          "prompt_per_second": 1130.1980935629585,
+          "predicted_n": 512,
+          "predicted_ms": 10678.015,
+          "predicted_per_token_ms": 20.896311154598823,
+          "predicted_per_second": 47.85533640849915
+        }
+      },
+      {
+        "id": "hexagon",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 335,
+          "prompt_ms": 262.147,
+          "prompt_per_token_ms": 0.7825283582089552,
+          "prompt_per_second": 1277.9089594769346,
+          "predicted_n": 512,
+          "predicted_ms": 10706.163,
+          "predicted_per_token_ms": 20.951395303326812,
+          "predicted_per_second": 47.72951803554644
+        }
+      },
+      {
+        "id": "solar",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 330,
+          "prompt_ms": 261.617,
+          "prompt_per_token_ms": 0.792778787878788,
+          "prompt_per_second": 1261.385919110761,
+          "predicted_n": 512,
+          "predicted_ms": 10684.422,
+          "predicted_per_token_ms": 20.908849315068494,
+          "predicted_per_second": 47.826639569271975
+        }
+      }
+    ]
+  },
+  "GPU0": {
+    "on": [
+      {
+        "id": "pelican",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 311,
+          "prompt_ms": 357.505,
+          "prompt_per_token_ms": 1.1495337620578778,
+          "prompt_per_second": 869.9179032461085,
+          "predicted_n": 512,
+          "predicted_ms": 5862.51,
+          "predicted_per_token_ms": 11.472622309197652,
+          "predicted_per_second": 87.16403042382869,
+          "draft_n": 2382,
+          "draft_n_accepted": 349
+        }
+      },
+      {
+        "id": "hexagon",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 335,
+          "prompt_ms": 288.468,
+          "prompt_per_token_ms": 0.8610985074626866,
+          "prompt_per_second": 1161.307320049364,
+          "predicted_n": 512,
+          "predicted_ms": 4381.185,
+          "predicted_per_token_ms": 8.573747553816048,
+          "predicted_per_second": 116.63511127697186,
+          "draft_n": 1817,
+          "draft_n_accepted": 388
+        }
+      },
+      {
+        "id": "solar",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 330,
+          "prompt_ms": 291.385,
+          "prompt_per_token_ms": 0.8829848484848485,
+          "prompt_per_second": 1132.5222643581517,
+          "predicted_n": 512,
+          "predicted_ms": 4641.983,
+          "predicted_per_token_ms": 9.084115459882584,
+          "predicted_per_second": 110.08226441156721,
+          "draft_n": 1909,
+          "draft_n_accepted": 382
+        }
+      }
+    ],
+    "off": [
+      {
+        "id": "pelican",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 311,
+          "prompt_ms": 321.727,
+          "prompt_per_token_ms": 1.034491961414791,
+          "prompt_per_second": 966.6580672433461,
+          "predicted_n": 512,
+          "predicted_ms": 11710.924,
+          "predicted_per_token_ms": 22.91765949119374,
+          "predicted_per_second": 43.634473249079235
+        }
+      },
+      {
+        "id": "hexagon",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 335,
+          "prompt_ms": 288.92,
+          "prompt_per_token_ms": 0.8624477611940299,
+          "prompt_per_second": 1159.4905164059255,
+          "predicted_n": 512,
+          "predicted_ms": 11787.909,
+          "predicted_per_token_ms": 23.06831506849315,
+          "predicted_per_second": 43.349503291890024
+        }
+      },
+      {
+        "id": "solar",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 330,
+          "prompt_ms": 300.675,
+          "prompt_per_token_ms": 0.9111363636363636,
+          "prompt_per_second": 1097.530556248441,
+          "predicted_n": 512,
+          "predicted_ms": 11853.186,
+          "predicted_per_token_ms": 23.19605870841487,
+          "predicted_per_second": 43.11077207427606
+        }
+      }
+    ],
+    "draft_max_3": [
+      {
+        "id": "pelican",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 311,
+          "prompt_ms": 444.239,
+          "prompt_per_token_ms": 1.4284212218649517,
+          "prompt_per_second": 700.0736090257723,
+          "predicted_n": 512,
+          "predicted_ms": 7128.676,
+          "predicted_per_token_ms": 13.950442270058709,
+          "predicted_per_second": 71.68231520130807,
+          "draft_n": 678,
+          "draft_n_accepted": 284
+        }
+      },
+      {
+        "id": "hexagon",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 335,
+          "prompt_ms": 300.093,
+          "prompt_per_token_ms": 0.8958,
+          "prompt_per_second": 1116.3206072784103,
+          "predicted_n": 512,
+          "predicted_ms": 5679.76,
+          "predicted_per_token_ms": 11.114990215264188,
+          "predicted_per_second": 89.96859022212206,
+          "draft_n": 562,
+          "draft_n_accepted": 323
+        }
+      },
+      {
+        "id": "solar",
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 330,
+          "prompt_ms": 294.975,
+          "prompt_per_token_ms": 0.8938636363636364,
+          "prompt_per_second": 1118.738876175947,
+          "predicted_n": 512,
+          "predicted_ms": 5499.146,
+          "predicted_per_token_ms": 10.761538160469668,
+          "predicted_per_second": 92.92351939737553,
+          "draft_n": 536,
+          "draft_n_accepted": 332
+        }
+      }
+    ]
+  }
+}

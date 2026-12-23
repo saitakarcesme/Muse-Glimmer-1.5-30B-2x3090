@@ -1,0 +1,45 @@
+{
+  "suffix_html": "Return exactly one complete, self-contained HTML file in a single ```html code block, and nothing else after it. It must run by opening the file in a browser with no build step. Do not use external assets, images or fonts. If you use Three.js, load only this exact module through an importmap: \"three\": \"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js\" and \"three/addons/\": \"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/\".",
+  "prompts": [
+    {
+      "id": "pelican",
+      "title": "Pelican on a bicycle",
+      "prompt": "Draw an animated SVG of a pelican riding a bicycle. The wheels must spin, the legs must pedal, and the scenery behind should scroll to give a sense of movement. Make it charming and anatomically believable."
+    },
+    {
+      "id": "hexagon",
+      "title": "Balls in a spinning hexagon",
+      "prompt": "Simulate 20 numbered, differently coloured balls bouncing inside a slowly spinning hexagon. They are affected by gravity and friction, collide elastically with the rotating walls (including the wall's own velocity) and with each other, and the ball's spin is visible from its number. Use a canvas. Add a small readout of total kinetic energy."
+    },
+    {
+      "id": "solar",
+      "title": "3D solar system",
+      "prompt": "Build an interactive 3D solar system with Three.js: the sun with a glow, the eight planets at relative sizes and orbital speeds (scaled to be visible), Saturn's rings, Earth's moon, orbit lines, a starfield, and orbit controls. Add a speed slider and click-to-focus on a planet."
+    },
+    {
+      "id": "island",
+      "title": "Low-poly island",
+      "prompt": "Create a 3D low-poly island scene with Three.js: procedural terrain with a beach, grass and a snowy peak, animated ocean waves, a few trees and a campfire with flickering light, a day and night cycle with a visible sun and moon, soft shadows, and orbit controls."
+    },
+    {
+      "id": "snake",
+      "title": "Snake game",
+      "prompt": "Make a polished, fully playable Snake game. Smooth movement, arrow and WASD controls, score and persistent high score, speed that increases with score, a pause key, a game over screen with restart, and tasteful visual effects when eating food. It should look like a finished product."
+    },
+    {
+      "id": "landing",
+      "title": "Product landing page",
+      "prompt": "Design a stunning, modern landing page for an imaginary specialty coffee subscription brand called Ember. Include a hero, how it works, pricing with three tiers, testimonials, FAQ with working accordions, and a footer. Use CSS only for visuals, with subtle scroll and hover animations, a distinctive colour palette and excellent typography, and make it responsive."
+    },
+    {
+      "id": "pendulum",
+      "title": "Double pendulum lab",
+      "prompt": "Build an interactive double pendulum chaos lab: drag the bobs to set the starting position, run the physics accurately (RK4), draw a fading trail of the second bob, and show a second pendulum started 0.001 radians apart to illustrate divergence. Controls for masses, lengths, gravity, damping, reset and trail length."
+    },
+    {
+      "id": "galaxy",
+      "title": "Galaxy shader",
+      "prompt": "Create a mesmerising real-time WebGL galaxy: a spiral of at least 100,000 additive-blended particles with a glowing core, colour gradient from the core to the arms, slow rotation, subtle depth-of-field-like softness, and mouse-driven camera movement. Use Three.js with custom shaders."
+    }
+  ]
+}
